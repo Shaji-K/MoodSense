@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodSense – AI Mood Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 MoodSense</h1>
+        <p>Tell me how you feel...</p>
+        <textarea id="userText" rows="4" placeholder="e.g., I just got a promotion, I'm over the moon!"></textarea>
+        <button id="predictBtn">Detect Mood</button>
+        <div id="result" class="result-card hidden">
+            <h2>Your Mood:</h2>
+            <p id="moodLabel">—</p>
+            <p id="confidence">Confidence: —</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
